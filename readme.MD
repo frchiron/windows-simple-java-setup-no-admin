@@ -7,9 +7,6 @@ It mainly relies on portable software versions.
 > This setup is really for simple Java projects, it may not handle all production Java projects (for example if the project uses TestContainers)
 
 ## Setup installation
-### Intellij
-* Download Intellij Community Edition portable version (`.zip` extension ) from https://www.jetbrains.com/idea/download/?section=windows
-* Unzip it on your machine, for example in `C:\Users\<myUser>\Apps\ideaIC-2025.2.1.win`
 
 ### Jdk
 * Download Windows JDK portable version (`zip` extension) from https://jdk.java.net/25/ 
@@ -23,6 +20,11 @@ It mainly relies on portable software versions.
 * Download Git Portable version from https://git-scm.com/downloads/win (section `Portable ("thumbdrive edition")`)
 * Unzip it on your machine, for example in `C:\Users\<myUser>\Apps\Git`
 * Once extracted, you can run `git-bash.exe` 
+
+### Intellij
+* Download Intellij Community Edition portable version (`.zip` extension ) from https://www.jetbrains.com/idea/download/?section=windows
+* Unzip it on your machine, for example in `C:\Users\<myUser>\Apps\ideaIC-2025.2.1.win`
+* Run Intellij and update its settings for `Git`, `Maven` and `jdk`
 
 ### Environment variables
 * Open `Git Bash` and create a `.bash_profile` in your `$HOME` folder
