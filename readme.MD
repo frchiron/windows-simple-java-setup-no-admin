@@ -65,4 +65,16 @@ mvn clean install
 # [INFO] BUILD SUCCESS
 ```
 
+
+## Additionals
+
+### Npm
+* Download standalone NodeJS zip file from https://nodejs.org/en/download
+* Unzip it your on your machine, for example in `C:\Users\<myUser>\Apps\node`
+* Once extracted, open a Git Bash session, go your `$HOME` directory and add nodejs folder in `PATH`
+```
+cd $HOME
+echo "export PATH=\$PATH:\$HOME/Apps/node" >> .bash_profile
+```
+
 ## Miscellaneous
